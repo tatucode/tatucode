@@ -34,9 +34,6 @@ Aprendo colocando a mão na massa: projetos próprios, laboratórios, CTFs e amb
 
 ![Python](https://img.shields.io/badge/Python-2e1065?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-2e1065?style=for-the-badge&logo=fastapi&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-2e1065?style=for-the-badge&logo=sqlite&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-2e1065?style=for-the-badge&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-2e1065?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-2e1065?style=for-the-badge&logo=linux&logoColor=white)
 
-**Estudando agora**
-
-![Python](https://img.shields.io/badge/Python-a855f7?style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-a855f7?style=for-the-badge) ![Wireshark](https://img.shields.io/badge/Wireshark-a855f7?style=for-the-badge) ![Cloud](https://img.shields.io/badge/Cloud-a855f7?style=for-the-badge) ![SAST / DAST / SCA](https://img.shields.io/badge/SAST_%2F_DAST_%2F_SCA-a855f7?style=for-the-badge)
 
 ## 🎯 Projetos
 
